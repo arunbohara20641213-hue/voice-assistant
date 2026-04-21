@@ -1,0 +1,14 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+
+# Local config
+.env
+
+# Storage
+backend/storage/*.db
+backend/storage/chroma/
